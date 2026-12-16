@@ -1,0 +1,8 @@
+{
+  "name": "kilde",
+  "description": "Kilde for your assistant",
+  "owner": { "name": "Kilde" },
+  "plugins": [
+    { "name": "kilde", "source": "./plugins/kilde", "description": "Look up what Norwegian companies have published about themselves, with who published it, which version and when." }
+  ]
+}

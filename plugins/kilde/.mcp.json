@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kilde": {
+      "type": "http",
+      "url": "https://kgvldeksprrcoikkuddc.supabase.co/functions/v1/mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "kilde",
+  "interface": { "displayName": "Kilde" },
+  "plugins": [
+    {
+      "name": "kilde",
+      "source": { "source": "local", "path": "./plugins/kilde" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Research"
+    }
+  ]
+}
