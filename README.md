@@ -37,3 +37,7 @@ From the repository root:
 ## License
 
 MIT, see [LICENSE](LICENSE). The licence covers this plugin, not the documents companies publish through Kilde.
+
+## Privacy
+
+See [PRIVACY.md](PRIVACY.md).
