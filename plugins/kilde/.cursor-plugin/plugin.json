@@ -1,9 +1,10 @@
 {
   "name": "kilde",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Look up what Norwegian companies have published about themselves, with who published it, which version and when.",
   "author": { "name": "Kilde" },
   "license": "MIT",
+  "logo": "./assets/icon.png",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }
