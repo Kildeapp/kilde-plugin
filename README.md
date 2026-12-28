@@ -2,7 +2,7 @@
 
 Kilde lets your assistant look up what Norwegian companies have published about themselves. Every answer says who published it, which version it is and when. Kilde never says whether the content is true.
 
-The plugin holds two things: the address of the Kilde server (in `plugins/kilde/.mcp.json`) and a short guide telling the assistant when to use Kilde and how to cite it. No account or sign-in is needed.
+The plugin holds two things: the address of the Kilde server (in `plugins/kilde/.mcp.json`) and a short guide telling the assistant when to use Kilde and how to cite it. Looking up public documents needs no account or sign-in. To read documents that are shared with you, or to accept an invitation in the chat, you sign in with your Kilde account in Claude or ChatGPT.
 
 ## Install
 
@@ -16,7 +16,7 @@ The plugin holds two things: the address of the Kilde server (in `plugins/kilde/
 
 **Cursor** (its documentation now calls it Grok Build). On a Teams or Enterprise plan, an admin can import the repository as a team marketplace. To install it for yourself, clone the repository, copy `plugins/kilde` to `~/.cursor/plugins/local/kilde` and reload the window.
 
-**ChatGPT on the web.** The plugin is not in OpenAI's directory. Add the server instead: open `chatgpt.com/plugins`, select the plus button, choose Add custom MCP server, enter the server address from `plugins/kilde/.mcp.json`, and select No authentication. Workspace settings may restrict this.
+**ChatGPT on the web.** The plugin is not in OpenAI's directory. Add the server instead: open `chatgpt.com/plugins`, select the plus button, choose Add custom MCP server, enter the server address from `plugins/kilde/.mcp.json`, and select OAuth or no authentication. Workspace settings may restrict this.
 
 ## Install links
 
